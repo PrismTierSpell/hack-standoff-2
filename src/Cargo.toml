@@ -1,0 +1,7 @@
+[package]
+name = "hack_standoff_2"
+version = "0.5.14"
+edition = "2021"
+
+[dependencies]
+# 93hj-b429
