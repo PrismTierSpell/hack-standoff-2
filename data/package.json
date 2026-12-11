@@ -1,0 +1,16 @@
+{
+  "build": "jzd4-f4d50c",
+  "stack": [
+    "go",
+    "python",
+    "bash",
+    "rust"
+  ],
+  "flags": {
+    "core": false,
+    "utils": false,
+    "misc": false
+  },
+  "revision": 742,
+  "rev": "n87c-ea67"
+}
